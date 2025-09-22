@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar with Nested Dropdown</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: white;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #333;
+      padding: 10px 20px;
+    }
+
+    .logo a {
+      color: white;
+      font-size: 1.5rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+    }
+
+    .nav-links a:hover {
+      background: #575757;
+      border-radius: 5px;
+    }
+
+    /* Dropdown */
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: #444;
+      min-width: 160px;
+      z-index: 1000;
+    }
+
+    .dropdown-content a {
+      padding: 10px;
+      display: block;
+      color: white;
+      text-decoration: none;
+    }
+
+    .dropdown-content a:hover {
+      background: #666;
+    }
+
+    .dropdown:hover > .dropdown-content {
+      display: block;
+    }
+    .dropdown-sub {
+      position: relative;
+    }
+
+    .dropdown-sub .dropdown-content {
+      top: 0;
+      left: 100%; 
+      margin-left: 5px;
+    }
+
+    .dropdown-sub:hover > .dropdown-content {
+      display: block;
+    }
+    .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 80%;
+  max-width: 1200px;
+  margin: 30px;
+  justify-content: center;
+}
+
+.square {
+  display: flex;
+  width: 150px;
+  height: 150px;
+  justify-content: center;
+  align-items: center;
+  background: #333;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.square:hover {
+      background: rgb(91, 89, 89);
+      transform: scale(1.05);
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 80%;
+  max-width: 1200px;
+  margin: 30px;
+  justify-content: center;
+}
+
+.square {
+  display: flex;
+  width: 150px;
+  height: 150px;
+  justify-content: center;
+  align-items: center;
+  background: #333;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.square:hover {
+      background: rgb(91, 89, 89);
+      transform: scale(1.05);
+}
+ h2 {
+      margin-bottom: 20px;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .square {
+      position: relative;   
+      justify-content: center;
+      align-items: center;
+      width: 150px;
+      height: 150px;
+      background: #333;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .square:hover {
+      background: #575757;
+      transform: scale(1.05);
+    }
+    .square .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;     
+      left: 0;
+      background: #444;
+      min-width: 160px;
+      border-radius: 5px;
+      z-index: 100;
+    }
+
+    .square .dropdown-content a {
+      display: block;
+      padding: 10px;
+      color: white;
+      text-decoration: none;
+      text-align: left;
+    }
+
+    .square .dropdown-content a:hover {
+      background: #666;
+    }
+    .square:hover .dropdown-content {
+      display: block;
+    }
+    @media (max-width: 600px) {
+      .square {
+        width: 120px;
+        height: 120px;
+        font-size: 14px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo">
+      <a href="index.html">My Project</a>
+    </div>
+
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#services">Service</a>
+      <div class="dropdown">
+        <a href="#" class="dropbtn">Dropdown <i class="fa fa-caret-down"></i></a>
+        <div class="dropdown-content">
+          <div class="dropdown-sub">
+            <a href="./pseduo-class.html">pseduo-class<i class="fa fa-caret-right"></i></a>
+            <div class="dropdown-content">
+              <a href="./pseduo-class.html/Button Hover Effect.html">Button Hover Effect</a>
+              <a href="./pseduo-class.html/custome bullet for list.html">custome Bullet For List</a>
+              <a href="./pseduo-class.html/Decorative Title.html">Decorative Title </a>
+              <a href="./pseduo-class.html/Firstletter firstline.html">Firstletter firstline </a>
+              <a href="./pseduo-class.html/Form Field Focus.html">Form Focus</a>
+              <a href="./pseduo-class.html/List Interaction.html">List Interaction</a>
+              <a href="./pseduo-class.html/Navigation Menu Highlight.html">Navigation Menu Highlight </a>
+              <a href="./pseduo-class.html/notification badge.html">Notification Badge</a>
+              <a href="./pseduo-class.html/Quote Styling.html">Quote Styling</a>
+              <a href="./pseduo-class.html/Table Styling.html"> Table Styling </a>
+            </div>
+          </div>
+          <a href="./Advertise page.html">Advertise Page </a>
+          <a href="./ATMcard.html">ATMcard</a>
+          <a href="./flpkart.html">Flipkart</a>
+          <a href="./gallery .html">Gallery</a>
+          <a href="./googlehome.html">Google Home</a>
+          <a href="./media query navaber.html">Media Query Navbar </a>
+          <a href="./portfolio page .html">portfolio Page</a>
+          <a href="./Sigup.html">Sigup</a>
+          <a href="./slider.html">Slider</a>
+          <a href="./star shape.html">Star Shape</a>
+          <a href="./table.html">Table</a>
+          <a href="./trangle1.html">Triangle</a>
+        </div>
+      </div>
+
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+   <h2>My Projects</h2>
+
+  <div class="container">
+    <div class="square"> Pseduo-class<i class="fa fa-caret-down"></i>
+      <div class="dropdown-content">
+        <a href="#">Button Hover Effect</a>
+        <a href="#">Custom Bullet List</a>
+        <a href="#">Decorative Title</a>
+        <a href="#">Form Focus</a>
+        <a href="#">Notification Badge</a>
+      </div>
+    </div>
+      <a href="./Advertise page.html" class="square">Advertise Page </a>
+          <a href="./ATMcard.html"class="square">ATMcard</a>
+          <a href="./flpkart.html"class="square">Flipkart</a>
+          <a href="./gallery .html"class="square">Gallery</a>
+          <a href="./googlehome.html"class="square">Google Home</a>
+          <a href="./media query navaber.html"class="square">Media Query Navbar </a>
+          <a href="./portfolio page .html"class="square">portfolio Page</a>
+          <a href="./Sigup.html"class="square">Sigup</a>
+          <a href="./slider.html"class="square">Slider</a>
+          <a href="./star shape.html"class="square">Star Shape</a>
+          <a href="./table.html"class="square">Table</a>
+          <a href="./trangle1.html"class="square">Triangle</a>
+  </div>
+</body>
+</html>
